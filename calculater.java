@@ -22,6 +22,14 @@ public class calculater {
         System.out.println("Difference: " + difference);
         scanner.close();
 
+        int factorial = 1;
+         for (int i = num1; i >=1; i++){
+             factorial = factorial * i;
+         }
+        System.out.println("factorial of first number = " + factorial);
+
+
+
     }
 
 
