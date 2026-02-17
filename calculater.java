@@ -14,7 +14,20 @@ public class calculater {
 
         System.out.println("Sum: " + sum);
         System.out.println("Difference: " + difference);
+
+
+        int power = 1;
+        for (int i = 1; i<= num2; i++){
+            power = power * num1;
+        }
+        System.out.println("Power result: " +power );
+
         scanner.close();
+
+
+
+
+
 
     }
 
