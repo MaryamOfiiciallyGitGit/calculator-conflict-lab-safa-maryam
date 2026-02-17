@@ -20,13 +20,26 @@ public class calculater {
         int difference = num1 - num2;
         System.out.println("Sum: " + sum);
         System.out.println("Difference: " + difference);
+
+
+        int power = 1;
+        for (int i = 1; i<= num2; i++){
+            power = power * num1;
+        }
+        System.out.println("Power result: " +power );
+
         scanner.close();
 
+
         int factorial = 1;
-         for (int i = num1; i >=1; i++){
+        for (int i = num1; i >=1; i++){
              factorial = factorial * i;
          }
         System.out.println("factorial of first number = " + factorial);
+
+
+
+
 
 
 
